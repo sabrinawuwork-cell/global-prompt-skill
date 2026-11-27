@@ -1,0 +1,4 @@
+interface:
+  display_name: "全局提示词skill"
+  short_description: "根据剧本、分镜和场地资料编写或修订可直接交接的逐场全局提示词"
+  default_prompt: "用 $global-prompt-skill 根据这些分镜和场景图，给我每场的全局提示词。"
